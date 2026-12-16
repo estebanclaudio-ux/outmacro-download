@@ -2,7 +2,7 @@
 
 Installer downloads for Outmacro, the League of Legends match review and draft tool.
 
-**[Download the latest installer](https://github.com/Estebanclaudio-ux/outmacro-download/releases/latest/download/Outmacro-Setup.exe)**
+**[Download the latest installer](https://github.com/Estebanclaudio-ux/outmacro-download/raw/main/Outmacro-Setup.exe)**
 
 Run `Outmacro-Setup.exe`: it installs itself, adds a shortcut, and keeps itself up to date.
 
